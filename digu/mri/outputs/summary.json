@@ -1,0 +1,8 @@
+{
+  "selected": "Features + SVM",
+  "train_n": 5521,
+  "test_n": 1205,
+  "skipped_or_duplicate": 297,
+  "feature_ms_per_image": 76.85311107790666,
+  "model_kb": 40933.2978515625
+}

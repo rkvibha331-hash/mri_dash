@@ -1,0 +1,8 @@
+numpy==2.5.4
+pandas==3.1.2
+opencv-contrib-python-headless==5.0.0.93
+matplotlib==3.11.2
+scikit-learn==1.9.1
+streamlit==1.69.0
+joblib==1.6.0
+kagglehub==1.0.4
